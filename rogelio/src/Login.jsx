@@ -24,13 +24,25 @@ function Login({ setIsAuth }) {
       width="300px"
       margin="100px auto"
     >
-      <Typography variant="h5">Login</Typography>
+      <Typography  variant="h5" sx={{ color: 'white' }}>Login</Typography>
 
       <TextField
         label="Usuario"
         variant="outlined"
         value={user}
         onChange={(e) => setUser(e.target.value)}
+        sx={{
+          input: { color: 'white' },
+          label: { color: 'white' },
+          '& .MuiOutlinedInput-root': {
+             '& fieldset': {
+               borderColor: 'white',
+             },
+              '&:hover fieldset': {
+                borderColor: '#90caf9',
+              }
+           }
+        }}
       />
 
       <TextField
@@ -39,6 +51,18 @@ function Login({ setIsAuth }) {
         variant="outlined"
         value={password}
         onChange={(e) => setPassword(e.target.value)}
+        sx={{
+          input: { color: 'white' },
+          label: { color: 'white' },
+          '& .MuiOutlinedInput-root': {
+             '& fieldset': {
+               borderColor: 'white',
+             },
+             '&:hover fieldset': {
+               borderColor: '#90caf9',
+             }
+           }
+        }}
       />
 
       <Button variant="contained" onClick={handleLogin}>

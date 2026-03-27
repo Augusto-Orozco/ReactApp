@@ -12,13 +12,16 @@ function Navbar({ setIsAuth }) {
   return (
     <AppBar position="static">
       <Toolbar>
-        <Typography variant="h6" sx={{ flexGrow: 1 }}>
-          Mi App
-        </Typography>
+        <Typography variant="h6" sx={{ flexGrow: 1 }}> </Typography>
 
         <Button color="inherit" onClick={() => navigate('/dashboard')}>
           Dashboard
         </Button>
+        
+        <Button color="inherit" onClick={() => navigate('/creador')}>
+          Creador
+        </Button>
+
 
         <Button color="inherit" onClick={handleLogout}>
           Logout
