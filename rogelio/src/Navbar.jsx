@@ -1,0 +1,31 @@
+import { AppBar, Toolbar, Button, Typography } from '@mui/material'
+import { useNavigate } from 'react-router-dom'
+
+function Navbar({ setIsAuth }) {
+  const navigate = useNavigate()
+
+  const handleLogout = () => {
+    setIsAuth(false)
+    navigate('/')
+  }
+
+  return (
+    <AppBar position="static">
+      <Toolbar>
+        <Typography variant="h6" sx={{ flexGrow: 1 }}>
+          Mi App
+        </Typography>
+
+        <Button color="inherit" onClick={() => navigate('/dashboard')}>
+          Dashboard
+        </Button>
+
+        <Button color="inherit" onClick={handleLogout}>
+          Logout
+        </Button>
+      </Toolbar>
+    </AppBar>
+  )
+}
+
+export default Navbar
